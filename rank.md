@@ -6,3 +6,4 @@
 |Supporter|Supporter|
 |Elite|Elite|
 |Hero|Hero|
+|Titan|Titan|
